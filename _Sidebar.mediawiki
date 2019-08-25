@@ -1,0 +1,1 @@
+https://github.com/lyric143/beauty-.wiki.git
